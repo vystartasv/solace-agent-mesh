@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.24.2](https://github.com/SolaceLabs/solace-agent-mesh/compare/1.24.1...1.24.2) (2026-05-06)
+
+
+### Bug Fixes
+
+* **DATAGO-129192:** Fix broken link from a recent doc update ([#1511](https://github.com/SolaceLabs/solace-agent-mesh/issues/1511)) ([f9eac54](https://github.com/SolaceLabs/solace-agent-mesh/commit/f9eac54badbca691ec18f9b978b56753b218ad9a))
+* **DATAGO-134114:** replace hardcoded max_llm_calls_per_task with constant and increase value to 30 ([#1471](https://github.com/SolaceLabs/solace-agent-mesh/issues/1471)) ([5b94bee](https://github.com/SolaceLabs/solace-agent-mesh/commit/5b94bee0d47211bb2ff19d57f9c47fb4b5612efd))
+
 ## [1.24.1](https://github.com/SolaceLabs/solace-agent-mesh/compare/1.24.0...1.24.1) (2026-05-05)
 
 
